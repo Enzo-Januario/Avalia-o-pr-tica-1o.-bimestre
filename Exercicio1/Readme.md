@@ -1,0 +1,5 @@
+O Factory Method foi escolhido para centralizar a criação dos objetos de transporte, permitindo instanciar diferentes tipos (terrestre, aéreo e marítimo) sem acoplar o código principal às classes concretas. Isso facilita futuras extensões, como adicionar novos meios de transporte, sem alterar o funcionamento do sistema.
+
+O uso de Herança e Polimorfismo se deve à necessidade de definir um comportamento comum (calcularTarifa) e permitir que cada tipo de transporte tenha sua própria implementação, tornando o código mais flexível e reutilizável.
+
+Por fim, os princípios SOLID foram aplicados para manter o sistema organizado, de fácil manutenção e com baixo acoplamento. Cada classe tem uma responsabilidade bem definida e o sistema depende de abstrações em vez de implementações concretas, promovendo extensibilidade e clareza no design.
